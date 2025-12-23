@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To do list</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="listaTarefas">
+        <h2>Lista De Tarefas</h2>
+        <div class="row">
+          <input
+            type="text"
+            class="input"
+            placeholder="Digite uma nova Tarefa"
+            id="input"
+            onkeydown="addEnter(event)"
+          />
+          <button onclick="addTasks()" onkeydown="addEnter(event)">Add</button>
+          <button id="cleanAll" onclick="removeList()">
+            <img
+              width="30"
+              height="30"
+              src="https://img.icons8.com/ios-glyphs/30/filled-trash.png"
+              alt="Remover Todas as Tarefas"
+            />
+          </button>
+        </div>
+        <ul id="listContainer">
+          <!--
+                <li class="checked">task 1</li>
+                <li>task 2</li>
+              -->
+        </ul>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
